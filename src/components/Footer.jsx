@@ -5,7 +5,9 @@ function Footer(){
         color:"white",
         textAlign:"center",
         padding:"20px",
-        marginTop:"40px"
+        position:"fixed",
+        bottom:"0",
+        width:"100%"
       }}>
         <p>TechSolutions © 2026</p>
         <p>Facebook | Instagram | LinkedIn</p>
