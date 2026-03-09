@@ -1,74 +1,74 @@
 [
     {
     "id":1,
-    "nome":"Produto 1",
-    "imagem":"https://images.unsplash.com/photo-1513708927688-890a1c8c1d8b",
-    "descricao":"Descrição do produto 1"
+    "nome":"Notebook Profissional",
+    "imagem":"https://images.unsplash.com/photo-1517336714731-489689fd1ca8",
+    "descricao":"Notebook de alta performance para desenvolvimento e trabalho."
     },
     {
     "id":2,
-    "nome":"Produto 2",
-    "imagem":"https://images.unsplash.com/photo-1523275335684-37898b6baf30",
-    "descricao":"Descrição do produto 2"
+    "nome":"Servidor Cloud",
+    "imagem":"https://images.unsplash.com/photo-1581092921461-eab62e97a780",
+    "descricao":"Solução de servidores para armazenamento e processamento em nuvem."
     },
     {
     "id":3,
-    "nome":"Produto 3",
-    "imagem":"https://images.unsplash.com/photo-1512496015851-a90fb38ba796",
-    "descricao":"Descrição do produto 3"
+    "nome":"Monitor UltraWide",
+    "imagem":"https://images.unsplash.com/photo-1527443154391-507e9dc6c5cc",
+    "descricao":"Monitor ideal para produtividade e desenvolvimento."
     },
     {
     "id":4,
-    "nome":"Produto 4",
-    "imagem":"https://images.unsplash.com/photo-1505740420928-5e560c06d30e",
-    "descricao":"Descrição do produto 4"
+    "nome":"Teclado Mecânico",
+    "imagem":"https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=400",
+    "descricao":"Teclado mecânico de alta precisão para programadores."
     },
     {
     "id":5,
-    "nome":"Produto 5",
-    "imagem":"https://images.unsplash.com/photo-1491553895911-0055eca6402d",
-    "descricao":"Descrição do produto 5"
+    "nome":"Mouse Gamer",
+    "imagem":"https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=400",
+    "descricao":"Mouse de alta precisão para produtividade e performance."
     },
     {
     "id":6,
-    "nome":"Produto 6",
-    "imagem":"https://images.unsplash.com/photo-1519741497674-611481863552",
-    "descricao":"Descrição do produto 6"
+    "nome":"Headset Profissional",
+    "imagem":"https://images.unsplash.com/photo-1505740420928-5e560c06d30e",
+    "descricao":"Headset ideal para reuniões online e comunicação."
     },
     {
     "id":7,
-    "nome":"Produto 7",
-    "imagem":"https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f",
-    "descricao":"Descrição do produto 7"
+    "nome":"Placa de Vídeo",
+    "imagem":"https://images.unsplash.com/photo-1591488320449-011701bb6704",
+    "descricao":"GPU potente para processamento gráfico e inteligência artificial."
     },
     {
     "id":8,
-    "nome":"Produto 8",
-    "imagem":"https://images.unsplash.com/photo-1542291026-7eec264c27ff",
-    "descricao":"Descrição do produto 8"
+    "nome":"Servidor de Dados",
+    "imagem":"https://images.unsplash.com/photo-1558494949-ef010cbdcc31",
+    "descricao":"Equipamento para armazenamento seguro de grandes volumes de dados."
     },
     {
     "id":9,
-    "nome":"Produto 9",
-    "imagem":"https://images.unsplash.com/photo-1511385348-a52b4a160dc2",
-    "descricao":"Descrição do produto 9"
+    "nome":"Smartphone Corporativo",
+    "imagem":"https://images.unsplash.com/photo-1511707171634-5f897ff02aa9",
+    "descricao":"Smartphone moderno para produtividade e mobilidade."
     },
     {
     "id":10,
-    "nome":"Produto 10",
-    "imagem":"https://images.unsplash.com/photo-1520975922215-230d0b62d9c7",
-    "descricao":"Descrição do produto 10"
+    "nome":"Tablet Empresarial",
+    "imagem":"https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0",
+    "descricao":"Tablet para gestão de tarefas e aplicações empresariais."
     },
     {
     "id":11,
-    "nome":"Produto 11",
-    "imagem":"https://images.unsplash.com/photo-1585386959984-a4155224a1ad",
-    "descricao":"Descrição do produto 11"
+    "nome":"Notebook para Programação",
+    "imagem":"https://images.unsplash.com/photo-1498050108023-c5249f4df085",
+    "descricao":"Equipamento ideal para desenvolvimento de software."
     },
     {
     "id":12,
-    "nome":"Produto 12",
-    "imagem":"https://images.unsplash.com/photo-1503342217505-b0a15ec3261c",
-    "descricao":"Descrição do produto 12"
+    "nome":"Infraestrutura de Rede",
+    "imagem":"https://images.unsplash.com/photo-1581092334651-ddf26d9a09d0",
+    "descricao":"Equipamentos de rede para conectividade e segurança."
     }
     ]
