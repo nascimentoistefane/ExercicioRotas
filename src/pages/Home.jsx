@@ -1,5 +1,9 @@
-function Home(){
+import CarouselHome from "../components/Carousel"
+import Card from "../components/Card"
+
+/*function Home(){
     return(
+      
       <div style={{padding:"30px"}}>
   
         <h1>Bem-vindo à TechSolutions</h1>
@@ -41,7 +45,91 @@ function Home(){
         </ul>
   
       </div>
+      
     )
   }
   
-  export default Home
+  export default Home*/
+
+  function Home(){
+return(
+<div className="container">
+<CarouselHome/>
+<h2>Informações</h2>
+<div className="grid">
+<Card 
+titulo="Desenvolvimento Web"
+texto="Criamos sites modernos e responsivos utilizando tecnologias atuais."
+imagem="https://images.unsplash.com/photo-1498050108023-c5249f4df085"
+/>
+
+<Card 
+titulo="Aplicativos Mobile"
+texto="Desenvolvimento de aplicativos Android e iOS com alta performance."
+imagem="https://images.unsplash.com/photo-1551650975-87deedd944c3"
+/>
+
+<Card 
+titulo="Sistemas Empresariais"
+texto="Soluções digitais para melhorar processos e produtividade nas empresas."
+imagem="https://images.unsplash.com/photo-1519389950473-47ba0277781c"
+/>
+
+<Card 
+titulo="Cloud Computing"
+texto="Armazenamento e gerenciamento de dados em servidores na nuvem."
+imagem="https://images.unsplash.com/photo-1451187580459-43490279c0fa"
+/>
+
+<Card 
+titulo="Banco de Dados"
+texto="Estruturação e gerenciamento seguro de grandes volumes de dados."
+imagem="https://images.unsplash.com/photo-1544383835-bda2bc66a55d"
+/>
+
+<Card 
+titulo="Segurança Digital"
+texto="Proteção de sistemas e informações contra ameaças virtuais."
+imagem="https://images.unsplash.com/photo-1550751827-4bd374c3f58b"
+/>
+
+<Card 
+titulo="UX/UI Design"
+texto="Design moderno focado na melhor experiência do usuário."
+imagem="https://images.unsplash.com/photo-1545235617-9465d2a55698"
+/>
+
+<Card 
+titulo="E-commerce"
+texto="Criação de lojas virtuais completas para vendas online."
+imagem="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d"
+/>
+
+<Card 
+titulo="Automação de Sistemas"
+texto="Automatizamos processos para aumentar eficiência e reduzir custos."
+imagem="https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc"
+/>
+
+<Card 
+titulo="Inteligência Artificial"
+texto="Soluções inteligentes que utilizam análise de dados e automação."
+imagem="https://images.unsplash.com/photo-1677442136019-21780ecad995"
+/>
+
+<Card 
+titulo="Consultoria em TI"
+texto="Ajudamos empresas a escolher as melhores soluções tecnológicas."
+imagem="https://images.unsplash.com/photo-1521737604893-d14cc237f11d"
+/>
+
+<Card 
+titulo="Transformação Digital"
+texto="Modernizamos processos empresariais através da tecnologia."
+imagem="https://images.unsplash.com/photo-1518779578993-ec3579fee39f"
+/>
+</div>
+</div>
+)
+}
+export default Home

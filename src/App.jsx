@@ -8,6 +8,8 @@ import Produtos from "./pages/Produtos"
 import Empresa from "./pages/Empresa"
 import Contato from "./pages/Contato"
 
+import "./styles/style.css"
+
 function App() {
   return (
     <BrowserRouter>
